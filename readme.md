@@ -16,11 +16,6 @@ The internal controller uses the Lee's geometric tracking controller and it is t
 
 **Compared to Mavswarm1, Mavswarm2 has a simpler installation, and the code is more self-contained. Everything is in the header files, so easier to manage and export as a library.**.
 
-| Drone stabilization | Letter formation |
-|:-------------------:|:----------------:|
-| <img src="https://github.com/infyier/multi_uav_simulator/blob/ros2/cover.png?raw=true" width="600"> | <img src="https://github.com/infyier/multi_uav_simulator/blob/ros2/cover2.png?raw=true" width="300"> |
-| *A swarm of 10 drones stabilizing from an upside-down initialization* | *10 drones forming letter "U"* |
-
 ## Installation
 
 **Install the dependencies**
